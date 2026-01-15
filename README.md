@@ -8,14 +8,15 @@ This project replicates the Medium tutorial “Building a Self-Correcting AI: A 
    ```bash
    pip install -r requirements.txt
    ```
-3. Copy the env template and add your keys (template is prefilled with sample values):
+3. Copy the env template and add your keys:
    ```bash
    cp env.example .env
    ```
+   Then edit `.env` and add:
    - `GOOGLE_API_KEY`=your_key_here
    - `MODEL_PROVIDER`=google_genai
    - `MODEL_ID`=gemini-2.0-flash-exp
-   - `TAVILY_API_KEY`=
+   - `TAVILY_API_KEY`=your_key_here
 
 ## Run
 ```bash
